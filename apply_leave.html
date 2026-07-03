@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Apply for Leave</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>📝</h1>
+
+<h2>Leave Application</h2>
+
+<p>Please complete the form below.</p>
+
+<input type="text" placeholder="Full Name">
+
+<input type="text" placeholder="Department">
+
+<select>
+<option>Annual Leave</option>
+<option>Sick Leave</option>
+<option>Family Responsibility Leave</option>
+<option>Maternity Leave</option>
+</select>
+
+<label>Start Date</label>
+<input type="date">
+
+<label>End Date</label>
+<input type="date">
+
+<textarea placeholder="Reason for Leave"></textarea>
+
+<button onclick="submitLeave()">
+Submit Application
+</button>
+
+<br><br>
+
+<button onclick="window.location.href='dashboard.html'">
+Back to Dashboard
+</button>
+
+</div>
+<script src="script.js"></script>
+</body>
+
+</html>
